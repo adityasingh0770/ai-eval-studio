@@ -1,0 +1,30 @@
+.layout { display: grid; grid-template-columns: 210px 1fr; gap: 1rem; align-items: start; }
+aside { position: sticky; top: 1rem; }
+aside ol { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.25rem; }
+aside button { width: 100%; text-align: left; display: flex; align-items: center; gap: 0.5rem; font-size: 0.88rem; }
+.dot { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--muted); flex: none; }
+.dot.done { background: var(--ok); border-color: var(--ok); }
+button.on .dot { border-color: #fff; }
+
+.annotate { display: grid; gap: 1rem; }
+.prompt p { font-size: 1.02rem; }
+.responses { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.response-text { background: var(--bg); border-radius: 8px; padding: 0.75rem; margin-bottom: 0.75rem; max-height: 320px; overflow: auto; }
+.rubric th { font-weight: 500; cursor: help; width: 45%; }
+.scale { display: flex; gap: 0.25rem; }
+.scale button { padding: 0.15rem 0.55rem; min-width: 2rem; }
+.flags { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; margin-top: 0.6rem; }
+.flags label { display: flex; align-items: center; gap: 0.3rem; font-size: 0.85rem; }
+.prefs { display: flex; gap: 0.35rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
+.rationale textarea { resize: vertical; }
+.actions { display: flex; align-items: center; gap: 0.8rem; margin-top: 0.7rem; flex-wrap: wrap; }
+.comparison { margin-top: 0.75rem; display: grid; gap: 0.5rem; }
+td.diff { color: var(--warn); font-weight: 700; }
+
+.results, .settings { display: grid; gap: 1rem; max-width: 980px; }
+.settings .card { display: grid; gap: 0.7rem; }
+
+@media (max-width: 860px) {
+  .layout, .responses { grid-template-columns: 1fr; }
+  aside { position: static; }
+}
